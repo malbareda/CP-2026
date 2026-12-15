@@ -27,6 +27,13 @@ El meu projecte d'Eclipse del curs. Cada classe `.java` té al costat **el seu a
 | 19 | `introbucles.introduccioFor` | [introduccioFor.md](src/introbucles/introduccioFor.md) | `for`: inici/condició/increment, comptar enrere, increments raros |
 | 20 | `ProblemasJOEL.segonDeBucles` | [segonDeBucles.md](src/ProblemasJOEL/segonDeBucles.md) | Exercici: casos de prova amb bucles niuats (`for` i `while`), `/* */` |
 | 21 | `buclesAcumulador.ElAcumulador` | [ElAcumulador.md](src/buclesAcumulador/ElAcumulador.md) | Comptador vs acumulador, sumar amb `for` / `while`, `Random` |
+| 22 | `operacionsStrings.novaContrasenya` | [novaContrasenya.md](src/operacionsStrings/novaContrasenya.md) | Strings: `equals`, `length`, `strip`, `charAt`, `Character.isDigit`... |
+| 23 | `arrays.IntroArrays` | [IntroArrays.md](src/arrays/IntroArrays.md) | Arrays: crear, escriure, llegir, recórrer, omplir |
+| 24 | `arrays.PrimerArray1` | [PrimerArray1.md](src/arrays/PrimerArray1.md) | Exercici: omplir un array i consultar una posició |
+| 25 | `arrays.exemplesSplit` | [exemplesSplit.md](src/arrays/exemplesSplit.md) | `split()` i el bucle for-each |
+| 26 | `Listas.IntroListas` | [IntroListas.md](src/Listas/IntroListas.md) | `ArrayList`: `add`, `get`, `set`, `remove`, `size` |
+| 27 | `Listas.LlistesStrings` | [LlistesStrings.md](src/Listas/LlistesStrings.md) | Llistes de text: `remove` per valor, `contains` |
+| 28 | `Listas.Dominados` | [Dominados.md](src/Listas/Dominados.md) | Exercici: array → llista, comparar llistes posició a posició |
 
 ## 📦 Paquets
 
@@ -42,6 +49,9 @@ Cada paquet té el seu `README.md` amb una explicació breu i els enllaços als 
 | [alternativesswitch](src/alternativesswitch/README.md) | El `switch` |
 | [introbucles](src/introbucles/README.md) | Bucles: `while` i `for` |
 | [buclesAcumulador](src/buclesAcumulador/README.md) | Acumuladors dins dels bucles |
+| [operacionsStrings](src/operacionsStrings/README.md) | Operacions amb text (`equals`, `length`, `charAt`...) |
+| [arrays](src/arrays/README.md) | Arrays, `split` i for-each |
+| [Listas](src/Listas/README.md) | Llistes (`ArrayList`) |
 
 ### Llegenda dels apunts
 
@@ -103,7 +113,13 @@ CP-2026/
 │   │   └── ...
 │   ├── introbucles/               ← bucles (while, for)
 │   │   └── ...
-│   └── buclesAcumulador/          ← acumuladors
+│   ├── buclesAcumulador/          ← acumuladors
+│   │   └── ...
+│   ├── operacionsStrings/         ← mètodes de String
+│   │   └── ...
+│   ├── arrays/                    ← arrays, split
+│   │   └── ...
+│   └── Listas/                    ← ArrayList
 │       └── ...
 └── bin/                  ← ⚙️ CODI COMPILAT (.class) → el genera Eclipse sol
 ```

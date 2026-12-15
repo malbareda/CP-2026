@@ -27,3 +27,6 @@ Són els primers passos: l'estructura d'un programa, escriure per pantalla i les
 | [alternativesswitch](alternativesswitch/README.md) | El `switch` |
 | [introbucles](introbucles/README.md) | Bucles: `while` i `for` |
 | [buclesAcumulador](buclesAcumulador/README.md) | Acumuladors dins dels bucles |
+| [operacionsStrings](operacionsStrings/README.md) | Operacions amb text (`equals`, `length`, `charAt`...) |
+| [arrays](arrays/README.md) | Arrays, `split` i for-each |
+| [Listas](Listas/README.md) | Llistes (`ArrayList`) |

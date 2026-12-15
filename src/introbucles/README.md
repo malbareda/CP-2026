@@ -41,3 +41,6 @@ Usos típics:
 | [ProblemasJOEL](../ProblemasJOEL/README.md) | Exercicis: Eleccions (`if`) i casos de prova (bucles) |
 | [alternativesswitch](../alternativesswitch/README.md) | El `switch` |
 | [buclesAcumulador](../buclesAcumulador/README.md) | Acumuladors dins dels bucles |
+| [operacionsStrings](../operacionsStrings/README.md) | Operacions amb text (`equals`, `length`, `charAt`...) |
+| [arrays](../arrays/README.md) | Arrays, `split` i for-each |
+| [Listas](../Listas/README.md) | Llistes (`ArrayList`) |

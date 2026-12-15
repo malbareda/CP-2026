@@ -1,6 +1,6 @@
 # ElAcumulador — Comptadors i acumuladors
 
-[🏠 Índex](../../README.md) · [📦 Paquet](README.md) · [⬅️ Anterior](../ProblemasJOEL/segonDeBucles.md)
+[🏠 Índex](../../README.md) · [📦 Paquet](README.md) · [⬅️ Anterior](../ProblemasJOEL/segonDeBucles.md) · [Següent ➡️](../operacionsStrings/novaContrasenya.md)
 
 Fitxer: `src/buclesAcumulador/ElAcumulador.java`
 

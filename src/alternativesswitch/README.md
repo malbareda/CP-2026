@@ -35,3 +35,6 @@ switch (variable) {
 | [ProblemasJOEL](../ProblemasJOEL/README.md) | Exercicis: Eleccions (`if`) i casos de prova (bucles) |
 | [introbucles](../introbucles/README.md) | Bucles: `while` i `for` |
 | [buclesAcumulador](../buclesAcumulador/README.md) | Acumuladors dins dels bucles |
+| [operacionsStrings](../operacionsStrings/README.md) | Operacions amb text (`equals`, `length`, `charAt`...) |
+| [arrays](../arrays/README.md) | Arrays, `split` i for-each |
+| [Listas](../Listas/README.md) | Llistes (`ArrayList`) |

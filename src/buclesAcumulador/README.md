@@ -35,3 +35,6 @@ System.out.println(acc);        // 3️⃣ després del bucle: el resultat
 | [ProblemasJOEL](../ProblemasJOEL/README.md) | Exercicis: Eleccions (`if`) i casos de prova (bucles) |
 | [alternativesswitch](../alternativesswitch/README.md) | El `switch` |
 | [introbucles](../introbucles/README.md) | Bucles: `while` i `for` |
+| [operacionsStrings](../operacionsStrings/README.md) | Operacions amb text (`equals`, `length`, `charAt`...) |
+| [arrays](../arrays/README.md) | Arrays, `split` i for-each |
+| [Listas](../Listas/README.md) | Llistes (`ArrayList`) |
